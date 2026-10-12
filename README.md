@@ -1,3 +1,5 @@
+**🌐 Language / Dil:** English | [Türkçe](README.tr.md)
+
 # STDERP — Defense Industry Process Tracking Software: Showcase Page
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
@@ -120,8 +122,8 @@ There is no build step, package manager or backend; the page runs directly in th
 STDERP/
 ├── index.html                  # Single page: all content lives here
 ├── style.css                   # Custom stylesheet
-├── README.md                   # Turkish documentation
-├── README.en.md                # English documentation
+├── README.md                   # English documentation
+├── README.tr.md                # Türkçe dokümantasyon
 └── images/
     ├── favicon.png             # Browser tab icon and footer logo
     ├── HETABIL-RENKLI.svg      # Hetabil logo (top menu)
