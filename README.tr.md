@@ -1,13 +1,13 @@
 **🌐 Language / Dil:** [English](README.md) | Türkçe
 
-# STDERP — Savunma Sanayi Süreç Takip Yazılımı Tanıtım Sayfası
+# STDERP: Savunma Sanayi Süreç Takip Yazılımı Tanıtım Sayfası
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.8-7952B3?logo=bootstrap&logoColor=white)
 ![Durum](https://img.shields.io/badge/Tür-Statik%20Web%20Sitesi-orange)
 
-**STDERP**, savunma sanayinde faaliyet gösteren firmaların üretim, tedarik ve operasyon süreçlerini uçtan uca yönetmesi için **Hetabil Yazılım** tarafından geliştirilen, MIL ve ISO standartlarına uygun bir süreç takip yazılımıdır.
+**STDERP**, savunma sanayinde faaliyet gösteren firmaların üretim, tedarik ve operasyon süreçlerini uçtan uca yönetmesi için **Hetabil Yazılım** tarafından geliştirilen bir süreç takip yazılımıdır. Şirketin tanımına göre MIL ve ISO standartlarına uygundur.
 
 Bu depo, STDERP'in **tanıtım (landing) sayfasını** içerir. Sayfa; yazılımın amacını, modüllerini, raporlama yeteneklerini ve standart uyumluluğunu ziyaretçiye anlatmak için hazırlanmıştır. Proje, Hetabil Yazılım'daki staj sürecinde geliştirilmiştir.
 
@@ -23,7 +23,7 @@ Bu depo, STDERP'in **tanıtım (landing) sayfasını** içerir. Sayfa; yazılım
 4. [Proje yapısı](#4-proje-yapısı)
 5. [Kurulum ve çalıştırma](#5-kurulum-ve-çalıştırma)
 6. [Sayfayı özelleştirme](#6-sayfayı-özelleştirme)
-7. [İletişim](#7-iletişim)
+7. [Sahiplik](#7-sahiplik)
 
 ---
 
@@ -44,18 +44,18 @@ Sayfa yukarıdan aşağıya şu bölümlerden oluşur:
 
 ### Yazılımın 12 modülü
 
-1. **Temel Tanımlamalar** — cari, personel, tezgah, malzeme, takım gibi ana veriler
-2. **Teklif** — maliyet hesaplama, yapılabilirlik analizi, tekliften siparişe dönüşüm
-3. **Sipariş** — müşteri siparişlerinin kaydı ve takibi
-4. **Satın Alma** — malzeme/hizmet talepleri ve tedarikçi yazışmaları
-5. **Stok** — depo ve stok hareketleri, kritik seviyede otomatik satın alma tetikleme
-6. **İş Emri Hazırlama** — üretim emirleri, rota ve reçete yönetimi
-7. **Kalite** — girdi kontrolü, uygunsuzluk yönetimi, ölçüm takibi, kalibrasyon, tedarikçi puanlama
-8. **Sevkiyat** — sevk emri, irsaliye ve teslim tutanağı
-9. **Yan Sanayi** — dış operasyondaki parçaların takibi
-10. **Üretim Veri Girişi** — sahadan iş başlatma, bitirme ve fire girişi
-11. **Ekipman Yönetimi** — kesici takım, aparat, tutucu ve kalıp takibi
-12. **Raporlar** — sipariş, üretim, kalite, maliyet, personel ve tezgah bazlı analiz
+1. **Temel Tanımlamalar**: cari, personel, tezgah, malzeme, takım gibi ana veriler
+2. **Teklif**: maliyet hesaplama, yapılabilirlik analizi, tekliften siparişe dönüşüm
+3. **Sipariş**: müşteri siparişlerinin kaydı ve takibi
+4. **Satın Alma**: malzeme/hizmet talepleri ve tedarikçi yazışmaları
+5. **Stok**: depo ve stok hareketleri, kritik seviyede otomatik satın alma tetikleme
+6. **İş Emri Hazırlama**: üretim emirleri, rota ve reçete yönetimi
+7. **Kalite**: girdi kontrolü, uygunsuzluk yönetimi, ölçüm takibi, kalibrasyon, tedarikçi puanlama
+8. **Sevkiyat**: sevk emri, irsaliye ve teslim tutanağı
+9. **Yan Sanayi**: dış operasyondaki parçaların takibi
+10. **Üretim Veri Girişi**: sahadan iş başlatma, bitirme ve fire girişi
+11. **Ekipman Yönetimi**: kesici takım, aparat, tutucu ve kalıp takibi
+12. **Raporlar**: sipariş, üretim, kalite, maliyet, personel ve tezgah bazlı analiz
 
 ### 24 raporlama türü
 
@@ -141,7 +141,7 @@ STDERP/
 
 Ek bir kurulum gerekmez. Aşağıdaki yöntemlerden birini seçebilirsiniz.
 
-### Yöntem A — Doğrudan tarayıcıda açma (en hızlısı)
+### Yöntem A: Doğrudan tarayıcıda açma (en hızlısı)
 
 1. Depoyu klonlayın:
    ```bash
@@ -153,7 +153,7 @@ Ek bir kurulum gerekmez. Aşağıdaki yöntemlerden birini seçebilirsiniz.
    ```
 3. `index.html` dosyasına çift tıklayın veya tarayıcıya sürükleyin.
 
-### Yöntem B — Yerel sunucu ile çalıştırma
+### Yöntem B: Yerel sunucu ile çalıştırma
 
 1. Depoyu klonlayıp klasöre girin (Yöntem A, adım 1–2).
 2. Klasörde basit bir sunucu başlatın (Python yüklüyse):
@@ -162,7 +162,7 @@ Ek bir kurulum gerekmez. Aşağıdaki yöntemlerden birini seçebilirsiniz.
    ```
 3. Tarayıcıda `http://localhost:8000` adresini açın.
 
-### Yöntem C — VS Code Live Server
+### Yöntem C: VS Code Live Server
 
 1. VS Code'da klasörü açın.
 2. **Live Server** eklentisini yükleyin.
@@ -187,13 +187,8 @@ Ek bir kurulum gerekmez. Aşağıdaki yöntemlerden birini seçebilirsiniz.
 
 ---
 
-## 7. İletişim
+## 7. Sahiplik
 
-STDERP'i detaylı incelemek ve firmanıza özel düzenlemeler için **Hetabil Yazılım** ile iletişime geçebilirsiniz.
-
-- **E-posta:** [info@hetabil.com](mailto:info@hetabil.com)
-- **Telefon:** +90 312 911 12 57
-- **Adres:** İvedik OSB Mah. 2224. Cad. No:1/116, Yenimahalle / Ankara — Teknopark Ankara TGB Yerleşkesi
-- **Web:** [hetabil.com](https://hetabil.com)
+Yazılım Hetabil Yazılım'a aittir; ayrıntı: [hetabil.com](https://hetabil.com).
 
 © Hetabil Yazılım 2022 – 2026. Tüm hakları saklıdır.

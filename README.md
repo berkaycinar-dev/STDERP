@@ -1,13 +1,13 @@
 **🌐 Language / Dil:** English | [Türkçe](README.tr.md)
 
-# STDERP — Defense Industry Process Tracking Software: Showcase Page
+# STDERP: Defense Industry Process Tracking Software, Showcase Page
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.8-7952B3?logo=bootstrap&logoColor=white)
 ![Type](https://img.shields.io/badge/Type-Static%20Website-orange)
 
-**STDERP** is a process tracking software developed by **Hetabil Yazılım** that lets companies in the defense industry manage their production, procurement and operations end to end, in line with MIL and ISO standards.
+**STDERP** is a process tracking software developed by **Hetabil Yazılım** that lets companies in the defense industry manage their production, procurement and operations end to end. According to the company's description, it is aligned with MIL and ISO standards.
 
 This repository contains the **showcase (landing) page** of STDERP. The page introduces the software's purpose, modules, reporting capabilities and standards compliance to visitors. The project was developed during an internship at Hetabil Yazılım.
 
@@ -23,7 +23,7 @@ This repository contains the **showcase (landing) page** of STDERP. The page int
 4. [Project structure](#4-project-structure)
 5. [Installation and running](#5-installation-and-running)
 6. [Customizing the page](#6-customizing-the-page)
-7. [Contact](#7-contact)
+7. [Ownership](#7-ownership)
 
 ---
 
@@ -44,18 +44,18 @@ From top to bottom, the page consists of the following sections:
 
 ### The 12 modules of the software
 
-1. **Basic Definitions** — master data such as customers/suppliers, personnel, machines, materials and tools
-2. **Quotation** — cost calculation, feasibility analysis, converting quotations into orders
-3. **Orders** — recording and tracking customer orders
-4. **Purchasing** — material/service requests and supplier correspondence
-5. **Stock** — warehouse and stock movements, automatic purchase triggering at critical stock levels
-6. **Work Order Preparation** — production orders, routing and bill-of-materials management
-7. **Quality** — incoming inspection, nonconformity management, measurement tracking, calibration, supplier scoring
-8. **Shipping** — shipping orders, delivery notes and delivery records
-9. **Subcontracting** — tracking parts sent out for external operations
-10. **Production Data Entry** — job start, job finish and scrap entry from the shop floor
-11. **Equipment Management** — tracking of cutting tools, fixtures, holders and molds
-12. **Reports** — analysis by order, production, quality, cost, personnel and machine
+1. **Basic Definitions**: master data such as customers/suppliers, personnel, machines, materials and tools
+2. **Quotation**: cost calculation, feasibility analysis, converting quotations into orders
+3. **Orders**: recording and tracking customer orders
+4. **Purchasing**: material/service requests and supplier correspondence
+5. **Stock**: warehouse and stock movements, automatic purchase triggering at critical stock levels
+6. **Work Order Preparation**: production orders, routing and bill-of-materials management
+7. **Quality**: incoming inspection, nonconformity management, measurement tracking, calibration, supplier scoring
+8. **Shipping**: shipping orders, delivery notes and delivery records
+9. **Subcontracting**: tracking parts sent out for external operations
+10. **Production Data Entry**: job start, job finish and scrap entry from the shop floor
+11. **Equipment Management**: tracking of cutting tools, fixtures, holders and molds
+12. **Reports**: analysis by order, production, quality, cost, personnel and machine
 
 ### 24 report types
 
@@ -141,7 +141,7 @@ STDERP/
 
 No extra setup is required. Pick one of the methods below.
 
-### Method A — Open directly in the browser (fastest)
+### Method A: Open directly in the browser (fastest)
 
 1. Clone the repository:
    ```bash
@@ -153,7 +153,7 @@ No extra setup is required. Pick one of the methods below.
    ```
 3. Double-click `index.html` or drag it into your browser.
 
-### Method B — Run with a local server
+### Method B: Run with a local server
 
 1. Clone the repository and enter the folder (Method A, steps 1–2).
 2. Start a simple server in the folder (if Python is installed):
@@ -162,7 +162,7 @@ No extra setup is required. Pick one of the methods below.
    ```
 3. Open `http://localhost:8000` in your browser.
 
-### Method C — VS Code Live Server
+### Method C: VS Code Live Server
 
 1. Open the folder in VS Code.
 2. Install the **Live Server** extension.
@@ -187,13 +187,8 @@ No extra setup is required. Pick one of the methods below.
 
 ---
 
-## 7. Contact
+## 7. Ownership
 
-To explore STDERP in detail or to request customizations for your company, get in touch with **Hetabil Yazılım**.
-
-- **Email:** [info@hetabil.com](mailto:info@hetabil.com)
-- **Phone:** +90 312 911 12 57
-- **Address:** İvedik OSB Mah. 2224. Cad. No:1/116, Yenimahalle / Ankara — Teknopark Ankara TGB Campus
-- **Web:** [hetabil.com](https://hetabil.com)
+The software belongs to Hetabil Yazılım; details: [hetabil.com](https://hetabil.com).
 
 © Hetabil Yazılım 2022 – 2026. All rights reserved.
